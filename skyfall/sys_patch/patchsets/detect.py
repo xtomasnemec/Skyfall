@@ -158,7 +158,6 @@ class HardwarePatchsetDetection:
                 gmux.GraphicsMultiplexer,
                 keyboard_backlight.KeyboardBacklight,
                 t1_security.T1SecurityChip,
-                cpu_missing_avx.CPUMissingAVX,
             ]
 
         self.device_properties = None
